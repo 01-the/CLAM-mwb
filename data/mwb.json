@@ -1,7 +1,7 @@
 {
-  "week_label": "November 23-29",
-  "bible_reading": "Lamentations 3-5",
-  "opening_song": "158",
+  "week_label": "November 30–December 6",
+  "bible_reading": "Ezekiel 1-2",
+  "opening_song": "65",
   "opening_time": "1 min.",
   "sections": [
     {
@@ -10,21 +10,21 @@
       "items": [
         {
           "num": 1,
-          "title": "Do Not Give Out When Experiencing Trials",
+          "title": "Keep Pace With Jehovah’s Celestial Chariot",
           "time": "10 min.",
-          "detail": "Appreciate what Jehovah has done for you (La 3:22; w24.01 30 ¶16)"
+          "detail": "[Play the VIDEO Introduction to Ezekiel.]"
         },
         {
           "num": 2,
           "title": "Spiritual Gems",
           "time": "10 min.",
-          "detail": "La 3:27​—What good can come from enduring hardships during youth? (w07 6/1 11 ¶5) Your answer"
+          "detail": "Eze 1:6, 10​—What do the four faces of each cherub in Ezekiel’s vision illustrate? (rr 43 ¶5; 45…"
         },
         {
           "num": 3,
           "title": "Bible Reading",
           "time": "4 min.",
-          "detail": "La 3:19-42 (th study 12)"
+          "detail": "Eze 2:1-10 (th study 2)"
         }
       ],
       "concluding": null
@@ -37,46 +37,46 @@
           "num": 4,
           "title": "Starting a Conversation",
           "time": "3 min.",
-          "detail": "HOUSE TO HOUSE. Share a Bible truth, such as one from appendix A of the Love People brochure. (lmd…"
+          "detail": "HOUSE TO HOUSE. Offer a Bible study. (lmd lesson 3 point 3)"
         },
         {
           "num": 5,
-          "title": "Starting a Conversation",
-          "time": "4 min.",
-          "detail": "INFORMAL WITNESSING. Offer a tract. (lmd lesson 4 point 3)"
+          "title": "Making Disciples",
+          "time": "5 min.",
+          "detail": "Encourage a Bible student who is dealing with family opposition. (lmd lesson 11 point 5)"
         },
         {
           "num": 6,
           "title": "Talk",
-          "time": "5 min.",
-          "detail": "w25.12 26-30​—Theme: Older Ones—​You Are an Asset to the Congregation. (th study 16)"
+          "time": "4 min.",
+          "detail": "lmd appendix A point 22​—Theme: God’s Kingdom Will Replace Human Governments. (th study 6)"
         }
       ],
       "concluding": null
     },
     {
       "section": "Living as Christians",
-      "song": "109",
+      "song": "63",
       "items": [
         {
           "num": 7,
-          "title": "Help Caregivers Not to Give Out",
+          "title": "Local Needs",
           "time": "15 min.",
-          "detail": "Discussion."
+          "detail": null
         },
         {
           "num": 8,
           "title": "Congregation Bible Study",
           "time": "30 min.",
-          "detail": "wcg chap. 18"
+          "detail": "wcg chap. 19"
         }
       ],
       "concluding": {
         "time": "3 min.",
-        "song": "74"
+        "song": "134"
       }
     }
   ],
-  "source_url": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-November-23-29-2026/",
-  "generated_at": "2026-11-29T07:10:02+00:00"
+  "source_url": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-November-30-December-6-2026/",
+  "generated_at": "2026-11-29T13:10:02+00:00"
 }
