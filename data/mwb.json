@@ -1,7 +1,7 @@
 {
-  "week_label": "November 30–December 6",
-  "bible_reading": "Ezekiel 1-2",
-  "opening_song": "65",
+  "week_label": "December 7-13",
+  "bible_reading": "Ezekiel 3-4",
+  "opening_song": "71",
   "opening_time": "1 min.",
   "sections": [
     {
@@ -10,21 +10,21 @@
       "items": [
         {
           "num": 1,
-          "title": "Keep Pace With Jehovah’s Celestial Chariot",
+          "title": "Why We Preach Fearlessly",
           "time": "10 min.",
-          "detail": "[Play the VIDEO Introduction to Ezekiel.]"
+          "detail": "Our strength and support come from Jehovah (Eze 3:8, 9; w22.11 5 ¶10-11)"
         },
         {
           "num": 2,
           "title": "Spiritual Gems",
           "time": "10 min.",
-          "detail": "Eze 1:6, 10​—What do the four faces of each cherub in Ezekiel’s vision illustrate? (rr 43 ¶5; 45…"
+          "detail": "Eze 4:12-15​—What do we learn from Jehovah’s willingness to listen to Ezekiel? (w94 8/1 13 ¶14-15)…"
         },
         {
           "num": 3,
           "title": "Bible Reading",
           "time": "4 min.",
-          "detail": "Eze 2:1-10 (th study 2)"
+          "detail": "Eze 3:16-27 (th study 2)"
         }
       ],
       "concluding": null
@@ -37,26 +37,26 @@
           "num": 4,
           "title": "Starting a Conversation",
           "time": "3 min.",
-          "detail": "HOUSE TO HOUSE. Offer a Bible study. (lmd lesson 3 point 3)"
+          "detail": "HOUSE TO HOUSE. Share a Bible truth, such as one from appendix A of the Love People brochure. (lmd…"
         },
         {
           "num": 5,
-          "title": "Making Disciples",
-          "time": "5 min.",
-          "detail": "Encourage a Bible student who is dealing with family opposition. (lmd lesson 11 point 5)"
+          "title": "Starting a Conversation",
+          "time": "4 min.",
+          "detail": "PUBLIC WITNESSING. The person has heard that Jehovah’s Witnesses are a cult. (lmd lesson 4 point 4)"
         },
         {
           "num": 6,
-          "title": "Talk",
-          "time": "4 min.",
-          "detail": "lmd appendix A point 22​—Theme: God’s Kingdom Will Replace Human Governments. (th study 6)"
+          "title": "Making Disciples",
+          "time": "5 min.",
+          "detail": "Talk to your student about cleanliness. (lmd lesson 12 point 4)"
         }
       ],
       "concluding": null
     },
     {
       "section": "Living as Christians",
-      "song": "63",
+      "song": "161",
       "items": [
         {
           "num": 7,
@@ -68,15 +68,15 @@
           "num": 8,
           "title": "Congregation Bible Study",
           "time": "30 min.",
-          "detail": "wcg chap. 19"
+          "detail": "wcg chap. 20"
         }
       ],
       "concluding": {
         "time": "3 min.",
-        "song": "134"
+        "song": "7"
       }
     }
   ],
-  "source_url": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-November-30-December-6-2026/",
-  "generated_at": "2026-12-06T07:10:02+00:00"
+  "source_url": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-December-7-13-2026/",
+  "generated_at": "2026-12-06T13:10:02+00:00"
 }
