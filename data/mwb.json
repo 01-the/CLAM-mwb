@@ -1,7 +1,7 @@
 {
-  "week_label": "December 7-13",
-  "bible_reading": "Ezekiel 3-4",
-  "opening_song": "71",
+  "week_label": "December 14-20",
+  "bible_reading": "Ezekiel 5-6",
+  "opening_song": "49",
   "opening_time": "1 min.",
   "sections": [
     {
@@ -10,21 +10,21 @@
       "items": [
         {
           "num": 1,
-          "title": "Why We Preach Fearlessly",
+          "title": "Idolaters Break Jehovah’s Heart",
           "time": "10 min.",
-          "detail": "Our strength and support come from Jehovah (Eze 3:8, 9; w22.11 5 ¶10-11)"
+          "detail": "Jehovah’s people became steeped in idolatry (Eze 5:11)"
         },
         {
           "num": 2,
           "title": "Spiritual Gems",
           "time": "10 min.",
-          "detail": "Eze 4:12-15​—What do we learn from Jehovah’s willingness to listen to Ezekiel? (w94 8/1 13 ¶14-15)…"
+          "detail": "Eze 5:1, 2​—What was the significance of Ezekiel’s actions? (rr 63 ¶6) Your answer"
         },
         {
           "num": 3,
           "title": "Bible Reading",
           "time": "4 min.",
-          "detail": "Eze 3:16-27 (th study 2)"
+          "detail": "Eze 6:1-10 (th study 5)"
         }
       ],
       "concluding": null
@@ -37,46 +37,46 @@
           "num": 4,
           "title": "Starting a Conversation",
           "time": "3 min.",
-          "detail": "HOUSE TO HOUSE. Share a Bible truth, such as one from appendix A of the Love People brochure. (lmd…"
+          "detail": "PUBLIC WITNESSING. The person wants to argue. (lmd lesson 4 point 5)"
         },
         {
           "num": 5,
-          "title": "Starting a Conversation",
+          "title": "Following Up",
           "time": "4 min.",
-          "detail": "PUBLIC WITNESSING. The person has heard that Jehovah’s Witnesses are a cult. (lmd lesson 4 point 4)"
+          "detail": "HOUSE TO HOUSE. Feature a magazine on the topic of your previous conversation. (lmd lesson 9 point…"
         },
         {
           "num": 6,
-          "title": "Making Disciples",
+          "title": "What Would You Say?",
           "time": "5 min.",
-          "detail": "Talk to your student about cleanliness. (lmd lesson 12 point 4)"
+          "detail": "Discussion. HOUSE TO HOUSE. Briefly review lmd lesson 1 point 4b. Refer to the picture, then ask…"
         }
       ],
       "concluding": null
     },
     {
       "section": "Living as Christians",
-      "song": "161",
+      "song": "153",
       "items": [
         {
           "num": 7,
-          "title": "Local Needs",
+          "title": "Why Refrain From Nationalistic Ceremonies?",
           "time": "15 min.",
-          "detail": null
+          "detail": "Discussion."
         },
         {
           "num": 8,
           "title": "Congregation Bible Study",
           "time": "30 min.",
-          "detail": "wcg chap. 20"
+          "detail": "wcg chap. 21"
         }
       ],
       "concluding": {
         "time": "3 min.",
-        "song": "7"
+        "song": "133"
       }
     }
   ],
-  "source_url": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-December-7-13-2026/",
-  "generated_at": "2026-12-13T07:10:02+00:00"
+  "source_url": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-December-14-20-2026/",
+  "generated_at": "2026-12-13T13:10:02+00:00"
 }
